@@ -1,0 +1,7 @@
+{
+  "name": "DesiScan - Smart Food Analyzer",
+  "description": "A skeuomorphic Indian food product analyzer that identifies ingredients, health risks, and suggests healthier, tastier, or cheaper alternatives using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
